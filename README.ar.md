@@ -2,6 +2,10 @@
 
 # إدارة العيادات
 
+
+![مخطط آلية عمل Clinic Management](docs/portfolio-cover.svg)
+
+
 **الحلول الرقمية 9 | مختبر هندسة البرمجيات**
 
 [النسخة الإنجليزية](README.md) · [الشفرة المصدرية](https://github.com/shakaleita/Clinic-management-system) · [تحميل المشروع](https://github.com/shakaleita/Clinic-management-system/archive/refs/heads/main.zip) · [نتائج الاختبارات](https://github.com/shakaleita/Clinic-management-system/actions)
