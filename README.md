@@ -1,5 +1,7 @@
 # Clinic Management System
 
+[العربية](README.ar.md) · English edition
+
 <!-- DS9-discovery -->
 **Clinic management system in C# and ASP.NET Core — source code, local demo and automated tests.**
 
