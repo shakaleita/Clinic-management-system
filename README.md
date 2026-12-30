@@ -1,5 +1,11 @@
 # Clinic Management System
 
+<!-- DS9-discovery -->
+**Clinic management system in C# and ASP.NET Core — source code, local demo and automated tests.**
+
+Medical appointment booking, practitioner scheduling and double-booking prevention in a synthetic-data demo. Includes a browser workspace, terminal mode and guided engineering tour. A focused learning and portfolio project, not a production management system.
+<!-- /DS9-discovery -->
+
 <!-- DS9-tour-intro -->
 **A booking calendar is useful only when it respects availability.**
 
